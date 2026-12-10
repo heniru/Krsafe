@@ -1,0 +1,34 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "krsafe"
+dynamic = ["version"]
+description = "지인용 한국 서비스 QR 로그인 도구 (뮤즈 VM용). 디버깅 포트 없음, 쿠키 내보내기 없음, 시간제한 세션"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE.md"]
+dependencies = [
+    "playwright>=1.49",
+    "pillow>=10",
+    "zxing-cpp>=2.2",
+    "qrcode>=7.4",
+    "websockets>=13",
+]
+
+[project.scripts]
+krsafe = "krsafe.cli:main"
+
+[tool.hatch.version]
+path = "src/krsafe/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/krsafe"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"skills/krsafe/SKILL.md" = "krsafe/SKILL.md"
+
+[tool.hatch.build.targets.sdist]
+include = ["src/krsafe", "skills", "tests", "README.md", "AGENTS.md", "LICENSE", "NOTICE.md", "install.sh"]

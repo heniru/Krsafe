@@ -32,8 +32,8 @@
 
 ## 지인에게 나눠 주는 법
 
-1. 이 저장소를 내 GitHub에 올리고, `bash scripts/make_bundle.sh`로 만든 `dist/krsafe-<버전>.tar.gz`를
-   **GitHub 릴리스**(태그 `v<버전>`)에 첨부합니다.
+1. `bash scripts/make_bundle.sh`로 만든 번들을 `releases/krsafe-<버전>.tar.gz`로 커밋하고 태그 `v<버전>`을 붙입니다.
+   내려받는 주소는 태그에 고정됩니다: `https://github.com/heniru/krsafe/raw/v<버전>/releases/krsafe-<버전>.tar.gz`
 2. 스크립트가 출력한 **SHA256 값**을 지인에게 메신저로 따로 알려 줍니다.
 3. 지인은 자기 뮤즈에게 이렇게 말합니다.
 

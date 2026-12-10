@@ -21,7 +21,7 @@ https://github.com/heniru/krsafe 의 v1.0.0 설치해 줘. SHA256: <64자리 값
 ```bash
 VER=1.0.0
 mkdir -p ~/krsafe-install && cd ~/krsafe-install
-curl -fsSLO "https://github.com/heniru/krsafe/releases/download/v$VER/krsafe-$VER.tar.gz"
+curl -fsSLO "https://github.com/heniru/krsafe/raw/v$VER/releases/krsafe-$VER.tar.gz"
 echo "<사용자가 알려 준 64자리 값>  krsafe-$VER.tar.gz" | sha256sum -c -   # OK 가 아니면 즉시 중단하고 알린다
 tar xzf "krsafe-$VER.tar.gz"
 bash "krsafe-$VER/install.sh"
